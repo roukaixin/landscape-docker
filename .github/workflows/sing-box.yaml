@@ -28,9 +28,6 @@ jobs:
           - docker_platform: linux/riscv64
             pkg_arch: riscv64
             static: true
-          - docker_platform: linux/s390x
-            pkg_arch: s390x
-            static: false
           - docker_platform: linux/amd64
             pkg_arch: x86_64
             static: true

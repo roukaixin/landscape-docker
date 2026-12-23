@@ -38,12 +38,6 @@ jobs:
             docker_builder_imager: golang:1.26.8
             docker_run_imager: alpine
             goarch: riscv64
-          - docker_platform: linux/s390x
-            pkg_arch: s390x
-            static: false
-            docker_builder_imager: golang:1.26.8
-            docker_run_imager: alpine
-            goarch: s390x
           - docker_platform: linux/amd64
             pkg_arch: x86_64
             static: true
